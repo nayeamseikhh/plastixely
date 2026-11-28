@@ -173,7 +173,7 @@ const DeliveryInformation = () => {
               notify us at{" "}
               <a
                 href="mailto:info@plastixely.com"
-                className="break-words font-bold italic text-blue-700 underline underline-offset-2"
+                className="break-words font-bold italic text-blue01 underline underline-offset-2"
               >
                 info@plastixely.com
               </a>{" "}
@@ -198,7 +198,7 @@ const DeliveryInformation = () => {
             our team at{" "}
             <a
               href="mailto:info@plastixely.com"
-              className="break-words font-bold italic text-blue-700 underline underline-offset-2"
+              className="break-words font-bold italic text-blue01 underline underline-offset-2"
             >
               info@plastixely.com
             </a>{" "}
