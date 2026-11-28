@@ -32,40 +32,40 @@ const DeliveryInformation = () => {
             Order Processing & Dispatch
           </h2>
 
-          <div className="space-y-5 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
+          <ul className="list-disc list-outside pl-6 space-y-5 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
 
-            <p className="text-justify">
+            <li className="text-justify">
               <strong className="font-bold">Processing Time:</strong>{" "}
               In-stock orders are typically processed and dispatched within{" "}
               <strong className="font-bold">1–2 working days</strong> of cleared payment
               (Monday through Friday, excluding bank/public holidays). Orders placed
               over the weekend or on a holiday will begin processing on the next working day.
-            </p>
+            </li>
 
-            <p className="text-justify">
+            <li className="text-justify">
               <strong className="font-bold">
                 Out-of-Stock & Special Order Items:
               </strong>{" "}
               If an item is not currently listed as in-stock, dispatch and delivery
               timeframes will differ from our standard schedule. Feel free to reach
               out to us for current lead times before placing your order.
-            </p>
+            </li>
 
-            <p className="text-justify">
+            <li className="text-justify">
               <strong className="font-bold">Multiple-Item Orders:</strong>{" "}
               If your order contains both in-stock and special-order items, we may
               hold the order until all items are ready or dispatch available items
               separately at our discretion.
-            </p>
+            </li>
 
-            <p className="text-justify">
+            <li className="text-justify">
               <strong className="font-bold">Click & Collect (Widnes):</strong>{" "}
               Local collection from our Widnes warehouse is available by prior
               arrangement. Please contact us before ordering to confirm stock
               availability and arrange a collection time.
-            </p>
+            </li>
 
-          </div>
+          </ul>
         </section>
 
         {/* Shipping & Logistics */}
@@ -75,9 +75,9 @@ const DeliveryInformation = () => {
             Shipping & Logistics
           </h2>
 
-          <div className="space-y-5 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
+          <ul className="list-disc list-outside pl-6 space-y-5 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
 
-            <p className="text-justify">
+            <li className="text-justify">
               <strong className="font-bold">
                 United Kingdom Domestic Shipping:
               </strong>{" "}
@@ -87,31 +87,31 @@ const DeliveryInformation = () => {
               Please note that couriers do not operate on UK bank or public holidays,
               so no deliveries take place on those dates. Shipping charges will be
               calculated and added to the final invoice based on your delivery address.
-            </p>
+            </li>
 
-            <p className="text-justify">
+            <li className="text-justify">
               <strong className="font-bold">UK Highlands & Islands:</strong>{" "}
               Deliveries to Northern Ireland, the Scottish Highlands and Islands,
               the Isle of Man, and the Channel Islands may incur additional courier
               surcharges and require an extra 1–2 working days for transit.
-            </p>
+            </li>
 
-            <p className="text-justify">
+            <li className="text-justify">
               <strong className="font-bold">International Shipping:</strong>{" "}
               Global delivery is available. Prospective international buyers are
               requested to message us directly with their country and postal code
               to receive a competitive, custom freight quotation.
-            </p>
+            </li>
 
-            <p className="text-justify">
+            <li className="text-justify">
               <strong className="font-bold">Customs, Duties & Taxes:</strong>{" "}
               International orders are shipped on a Delivered Duty Unpaid (DDU)
               basis unless stated otherwise at checkout. Any local import duties,
               customs fees, or VAT applied by the destination country are the
               responsibility of the buyer.
-            </p>
+            </li>
 
-            <p className="text-justify">
+            <li className="text-justify">
               <strong className="font-bold">
                 Order Tracking & Proof of Delivery:
               </strong>{" "}
@@ -121,9 +121,9 @@ const DeliveryInformation = () => {
               specialist courier shipments require a signature upon delivery,
               so please ensure someone is available at the delivery address
               to sign for the parcel.
-            </p>
+            </li>
 
-          </div>
+          </ul>
         </section>
 
         {/* Heavy, Bulky & Restricted Items */}
@@ -133,13 +133,15 @@ const DeliveryInformation = () => {
             Heavy, Bulky & Restricted Items
           </h2>
 
-          <p className="text-justify text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
-            Certain oversized automotive components, heavy power tools, or
-            items containing lithium-ion batteries may require specialist
-            courier handling and can be subject to regional shipping
-            restrictions. Any applicable surcharges will be clearly
-            calculated at checkout.
-          </p>
+          <ul className="list-disc list-outside pl-6 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
+            <li className="text-justify">
+              Certain oversized automotive components, heavy power tools, or
+              items containing lithium-ion batteries may require specialist
+              courier handling and can be subject to regional shipping
+              restrictions. Any applicable surcharges will be clearly
+              calculated at checkout.
+            </li>
+          </ul>
 
         </section>
 
@@ -150,9 +152,9 @@ const DeliveryInformation = () => {
             Delivery Issues & Damaged Parcels
           </h2>
 
-          <div className="space-y-5 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
+          <ul className="list-disc list-outside pl-6 space-y-5 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
 
-            <p className="text-justify">
+            <li className="text-justify">
               <strong className="font-bold">
                 Delivery Address & Failed Attempts:
               </strong>{" "}
@@ -160,9 +162,9 @@ const DeliveryInformation = () => {
               accurate at checkout. If a parcel is returned to our Widnes
               warehouse due to an incorrect address or repeated missed
               delivery attempts, a redelivery fee may apply.
-            </p>
+            </li>
 
-            <p className="text-justify">
+            <li className="text-justify">
               <strong className="font-bold">
                 Damaged or Missing Items:
               </strong>{" "}
@@ -178,9 +180,9 @@ const DeliveryInformation = () => {
               within <strong className="font-bold">48 hours</strong> of delivery,
               including clear photos of the packaging and item, so we can
               resolve this promptly with the courier.
-            </p>
+            </li>
 
-          </div>
+          </ul>
         </section>
 
         {/* Questions & Support */}
