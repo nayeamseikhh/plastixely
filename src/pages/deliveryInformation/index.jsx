@@ -4,13 +4,15 @@ const DeliveryInformation = () => {
     <main className="w-full bg-white px-4 py-6 text-black sm:px-6 md:px-8 md:py-8">
 
       {/* Centered Content Container */}
-      <article className="mx-auto w-full max-w-[1100px] font-poppins text-[17px] font-normal leading-[1.6] sm:text-[18px]">
+      <article className="mx-auto w-full max-w-275  font-poppins text-[17px] font-normal leading-[1.6] sm:text-[18px]">
 
         {/* Page Title */}
         <h1 className="mb-7 text-center text-[22px] font-bold leading-tight sm:text-[24px] md:text-[26px]">
           UK & International Delivery Information
         </h1>
 
+        {/* Introduction */}
+        
         {/* Introduction */}
         <p className="mx-auto mb-8 w-full text-justify text-[17px] leading-[1.6] sm:text-[18px] md:text-[19px]">
           At{" "}
@@ -19,11 +21,15 @@ const DeliveryInformation = () => {
           </strong>
           , we aim to dispatch all orders quickly and safely to customers across
           the UK and worldwide using reliable local and global couriers—including{" "}
-          <strong className="font-bold">
-            Royal Mail, Parcelforce, DHL, DPD, UPS, and Evri
-          </strong>
+          <strong className="font-bold">Royal Mail</strong>,{" "}
+          <strong className="font-bold">Parcelforce</strong>,{" "}
+          <strong className="font-bold">DHL</strong>,{" "}
+          <strong className="font-bold">DPD</strong>,{" "}
+          <strong className="font-bold">UPS</strong>, and{" "}
+          <strong className="font-bold">Evri</strong>
           —selected based on your location.
         </p>
+
 
         {/* Order Processing & Dispatch */}
         <section className="mb-9">
