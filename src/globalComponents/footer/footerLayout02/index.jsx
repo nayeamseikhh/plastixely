@@ -7,19 +7,19 @@ const FooterLayout02 = () => {
 
   return (
     <div className="flex flex-col items-center gap-4 text-center text-white font-poppins font-semibold text-lg leading-7 md:text-xl">
-      <p className="whitespace-normal text-white font-poppins font-semibold">
+      <Link className="whitespace-normal text-white font-poppins font-semibold" to="/weclome-to-our-world">
         {t("welcomeToOurWorld")}
-      </p>
+      </Link>
 
-      <p className="whitespace-normal text-white font-poppins font-semibold">
+      <Link className="whitespace-normal text-white font-poppins font-semibold" to="/get-in-touch">
         {t("getInTouch")}
-      </p>
+      </Link>
 
       <Link className="whitespace-normal text-white font-poppins font-semibold" to="/delivery-information">{t("deliveryInformation")}</Link>
 
-      <p className="whitespace-normal text-white font-poppins font-semibold">
+      <Link className="whitespace-normal text-white font-poppins font-semibold" to="/warranty">
         {t("warranty")}
-      </p>
+      </Link>
     </div>
   );
 };

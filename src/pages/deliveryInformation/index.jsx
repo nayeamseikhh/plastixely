@@ -7,14 +7,14 @@ const DeliveryInformation = () => {
       <article className="mx-auto w-full max-w-275  font-poppins text-[17px] font-normal leading-[1.6] sm:text-[18px]">
 
         {/* Page Title */}
-        <h1 className="mb-7 text-center text-[22px] font-bold leading-tight sm:text-[24px] md:text-[26px]">
+        <h1 className="mb-7 text-start text-[22px] font-bold leading-tight sm:text-[24px] md:text-[26px]">
           UK & International Delivery Information
         </h1>
 
         {/* Introduction */}
         
         {/* Introduction */}
-        <p className="mx-auto mb-8 w-full text-justify text-[17px] leading-[1.6] sm:text-[18px] md:text-[19px]">
+        <p className="mx-auto mb-8 w-full text-justify text-[17px] leading-[1.6] sm:text-[18px] md:text-[18px]">
           At{" "}
           <strong className="font-bold italic">
             FD Plastix, Toolz & Sparez Ltd
@@ -34,7 +34,7 @@ const DeliveryInformation = () => {
         {/* Order Processing & Dispatch */}
         <section className="mb-9">
 
-          <h2 className="mb-6 text-center text-[20px] font-bold sm:text-[21px] md:text-[22px]">
+          <h2 className="mb-6 text-start text-[20px] font-bold sm:text-[21px] md:text-[22px]">
             Order Processing & Dispatch
           </h2>
 
@@ -77,7 +77,7 @@ const DeliveryInformation = () => {
         {/* Shipping & Logistics */}
         <section className="mb-9">
 
-          <h2 className="mb-6 text-center text-[20px] font-bold sm:text-[21px] md:text-[22px]">
+          <h2 className="mb-6 text-start text-[20px] font-bold sm:text-[21px] md:text-[22px]">
             Shipping & Logistics
           </h2>
 
@@ -135,7 +135,7 @@ const DeliveryInformation = () => {
         {/* Heavy, Bulky & Restricted Items */}
         <section className="mb-9">
 
-          <h2 className="mb-6 text-center text-[20px] font-bold sm:text-[21px] md:text-[22px]">
+          <h2 className="mb-6 text-start text-[20px] font-bold sm:text-[21px] md:text-[22px]">
             Heavy, Bulky & Restricted Items
           </h2>
 
@@ -154,7 +154,7 @@ const DeliveryInformation = () => {
         {/* Delivery Issues & Damaged Parcels */}
         <section className="mb-9">
 
-          <h2 className="mb-6 text-center text-[20px] font-bold sm:text-[21px] md:text-[22px]">
+          <h2 className="mb-6 text-start text-[20px] font-bold sm:text-[21px] md:text-[22px]">
             Delivery Issues & Damaged Parcels
           </h2>
 
@@ -194,7 +194,7 @@ const DeliveryInformation = () => {
         {/* Questions & Support */}
         <section className="mt-9">
 
-          <h2 className="mb-5 text-center text-[20px] font-bold sm:text-[21px] md:text-[22px]">
+          <h2 className="mb-5 text-start text-[20px] font-bold sm:text-[21px] md:text-[22px]">
             Questions & Support
           </h2>
 
@@ -211,7 +211,7 @@ const DeliveryInformation = () => {
             with your order number or delivery postcode. For information on
             returning an item, please see our{" "}
             <strong className="font-bold">
-              Returns & Refunds Policy
+              Returns & Refunds page.
             </strong>.
           </p>
 

@@ -1,26 +1,27 @@
 
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router";
 
 const FooterLayout03 = () => {
   const { t } = useTranslation();
 
   return (
     <div className="flex flex-col items-center gap-4 text-center text-white font-poppins font-semibold text-lg leading-7 md:text-xl">
-      <p className="whitespace-normal text-white font-poppins font-semibold">
+      <Link className="whitespace-normal text-white font-poppins font-semibold" to="/privacy-policy">
         {t("privacyPolicy")}
-      </p>
+      </Link>
 
-      <p className="whitespace-normal text-white font-poppins font-semibold">
+      <Link className="whitespace-normal text-white font-poppins font-semibold" to="/terms-and-condition">
         {t("termsAndConditions")}
-      </p>
+      </Link>
 
-      <p className="whitespace-normal text-white font-poppins font-semibold">
-        {t("returnsPolicy")}
-      </p>
+      <Link className="whitespace-normal text-white font-poppins font-semibold" to="/returns&refunds">
+        {t("returns&refunds")}
+      </Link>
 
-      <p className="whitespace-normal text-white font-poppins font-semibold">
+      <Link className="whitespace-normal text-white font-poppins font-semibold" to="/cancellation-policy">
         {t("cancellationPolicy")}
-      </p>
+      </Link>
     </div>
   );
 };
