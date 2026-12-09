@@ -211,8 +211,9 @@ const DeliveryInformation = () => {
             with your order number or delivery postcode. For information on
             returning an item, please see our{" "}
             <strong className="font-bold">
-              Returns & Refunds page.
-            </strong>.
+              Returns & Refunds{" "}
+            </strong>
+            page.
           </p>
 
         </section>

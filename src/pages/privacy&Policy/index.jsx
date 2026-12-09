@@ -5,7 +5,7 @@ import React from "react";
 const SiteLink = () => (
   <a
     href="https://www.plastixely.com"
-    className="break-words font-bold text-blue01 underline underline-offset-2"
+    className="font-poppins break-words font-bold text-blue01 underline underline-offset-2"
     target="_blank"
     rel="noreferrer"
   >
@@ -17,7 +17,7 @@ const SiteLink = () => (
 const Mail = () => (
   <a
     href="mailto:info@plastixely.com"
-    className="break-words font-bold italic text-blue01 underline underline-offset-2"
+    className="font-poppins break-words font-bold italic text-blue01 underline underline-offset-2"
   >
     info@plastixely.com
   </a>
@@ -25,53 +25,60 @@ const Mail = () => (
 
 // Numbered Section Heading
 const Heading = ({ n, children }) => (
-  <h2 className="mb-6 mt-8 text-start text-[20px] font-bold sm:text-[21px] md:text-[22px]">
+  <h2 className="font-poppins mb-6 mt-8 text-start text-[20px] font-bold sm:text-[21px] md:text-[22px]">
     {n}. {children}
   </h2>
 );
 
 // Paragraph
 const Para = ({ children }) => (
-  <p className="my-3 text-justify text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
+  <p className="font-poppins my-3 text-justify text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
     {children}
   </p>
 );
 
 // Bullet Item
-const Bullet = ({ label, children }) => (
-  <li className="text-justify">
-    {label && <strong className="font-bold">{label}</strong>}{" "}
+const Bullet = ({
+  label,
+  children,
+  className = "text-justify",
+}) => (
+  <li className={`font-poppins ${className}`}>
+    {label && <strong className="font-poppins font-bold">{label}</strong>}{" "}
     {children}
   </li>
 );
 
 // Bullet List
 const List = ({ children }) => (
-  <ul className="list-disc list-outside space-y-5 pl-6 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
+  <ul className="font-poppins list-disc list-outside space-y-5 pl-6 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
     {children}
   </ul>
 );
 
 const PrivacyPolicy = () => {
   return (
-    <main className="w-full bg-white px-4 py-6 text-black sm:px-6 md:px-8 md:py-8">
+    <main className="font-poppins w-full bg-white px-4 py-6 text-black sm:px-6 md:px-8 md:py-8">
 
       {/* Centered Content Container */}
-      <article className="mx-auto w-full max-w-275 font-poppins text-[17px] font-normal leading-[1.6] sm:text-[18px]">
+      <article className="font-poppins mx-auto w-full max-w-275 text-[17px] font-normal leading-[1.6] sm:text-[18px]">
 
         {/* Page Title */}
-        <h1 className="mb-7 text-start text-[22px] font-bold leading-tight sm:text-[24px] md:text-[26px]">
+        <h1 className="font-poppins mb-7 text-start text-[22px] font-bold leading-tight sm:text-[24px] md:text-[26px]">
           Privacy Policy
         </h1>
 
         {/* Last Updated */}
-        <p className="mb-5 text-start text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
-          <strong className="font-bold">Last Updated:</strong> December 2026
+        <p className="font-poppins mb-5 text-start text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
+          <strong className="font-poppins font-bold">
+            Last Updated:
+          </strong>{" "}
+          December 2026
         </p>
 
         {/* Introduction */}
         <Para>
-          <strong className="font-bold italic">
+          <strong className="font-poppins font-bold italic">
             FD Plastix, Toolz &amp; Sparez Ltd
           </strong>{" "}
           (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) is committed to
@@ -79,11 +86,11 @@ const PrivacyPolicy = () => {
           how we collect, use, store, and protect your personal data when you
           visit or make a purchase from <SiteLink /> or directly from us via
           bank transfer, in accordance with the{" "}
-          <strong className="font-bold">
+          <strong className="font-poppins font-bold">
             UK General Data Protection Regulation (UK GDPR)
           </strong>{" "}
           and the{" "}
-          <strong className="font-bold">
+          <strong className="font-poppins font-bold">
             Data Protection Act 2018
           </strong>.
         </Para>
@@ -159,7 +166,11 @@ const PrivacyPolicy = () => {
               and analytics tools.
             </Bullet>
 
-            <Bullet label="Communications Data:">
+            {/* Communications Data - Fixed Alignment */}
+            <Bullet
+              label="Communications Data:"
+              className="text-left"
+            >
               Records of emails, vehicle compatibility inquiries, or support
               messages sent to <Mail />.
             </Bullet>
@@ -259,7 +270,7 @@ const PrivacyPolicy = () => {
 
           <List>
             <Bullet label="Order &amp; Tax Records:">
-              Retained for <strong className="font-bold">6 years</strong>{" "}
+              Retained for <strong className="font-poppins font-bold">6 years</strong>{" "}
               following the end of the financial year to comply with UK tax
               and accounting legislation.
             </Bullet>
@@ -333,7 +344,7 @@ const PrivacyPolicy = () => {
             authority, the Information Commissioner&apos;s Office (ICO), at{" "}
             <a
               href="https://ico.org.uk"
-              className="break-words font-bold text-blue01 underline underline-offset-2"
+              className="font-poppins break-words font-bold text-blue01 underline underline-offset-2"
               target="_blank"
               rel="noreferrer"
             >
