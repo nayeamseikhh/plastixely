@@ -7,8 +7,10 @@ const StickyComponents = () => {
   return (
     <>
       <Container>
-        <WhatsApp />
+        <div >
+          <WhatsApp />
         <LanguageChange />
+        </div>
       </Container>
     </>
   );

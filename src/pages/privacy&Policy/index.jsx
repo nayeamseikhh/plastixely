@@ -147,7 +147,7 @@ const PrivacyPolicy = () => {
             </Bullet>
 
             <Bullet label="Order &amp; Transaction Data:">
-              Details of the automotive parts, motorcycle accessories, or tools
+              Details of the products, spare parts, tools or accessories 
               you purchase, order history, warranty claims, and return records.
             </Bullet>
 
@@ -277,7 +277,7 @@ const PrivacyPolicy = () => {
 
             <Bullet label="Warranty &amp; Support Records:">
               Retained for the duration of your applicable warranty period
-              plus a reasonable timeframe to resolve any follow-up claims.
+              plus a reasonable time frame to resolve any follow-up claims.
             </Bullet>
           </List>
         </section>

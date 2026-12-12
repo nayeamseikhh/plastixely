@@ -50,7 +50,7 @@ const Warranty = () => {
                 Manufacturing Defects:
               </strong>{" "}
               Faults in materials or workmanship occurring under normal,
-              intended use within the timeframe stated on the product listing.
+              intended use within the time frame stated on the product listing.
             </li>
 
             <li className="font-poppins text-justify">

@@ -1,3 +1,4 @@
+
 import React from "react";
 
 const TermsAndCondition = () => {
@@ -16,7 +17,7 @@ const TermsAndCondition = () => {
             1. About Us
           </h2>
 
-          <p className="font-poppins my-3 text-justify text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
+          <p className="font-poppins my-3 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
             These Terms &amp; Conditions apply to all purchases made through{" "}
             <a
               href="https://www.plastixely.com"
@@ -58,20 +59,20 @@ const TermsAndCondition = () => {
           </h2>
 
           <ul className="font-poppins list-disc list-outside space-y-5 pl-6 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               All orders placed through our website or via direct inquiry
               constitute an offer to purchase goods subject to these Terms
               &amp; Conditions.
             </li>
 
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               Upon placing an online order, you will receive an automated
               acknowledgment email. A legally binding contract is formed only
               when we dispatch your items and send a dispatch confirmation
               email (or confirm cleared funds for direct bank transfer orders).
             </li>
 
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               We reserve the right to decline or cancel an order prior to
               dispatch due to stock unavailability, pricing errors, or payment
               authorization issues. In such cases, any payment taken will be
@@ -87,13 +88,13 @@ const TermsAndCondition = () => {
           </h2>
 
           <ul className="font-poppins list-disc list-outside space-y-5 pl-6 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               We supply a wide range of products, spare parts, tools and
               accessories, in new, open-box, or refurbished condition as
               clearly stated on each listing.
             </li>
 
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               <strong className="font-poppins font-bold">
                 Buyer Responsibility:
               </strong>{" "}
@@ -110,10 +111,11 @@ const TermsAndCondition = () => {
               prior to purchase.
             </li>
 
-            <li className="font-poppins text-justify">
-              Images on our website are for illustrative purposes; packaging
-              or minor cosmetic details may vary slightly from manufacturer
-              updates.
+            <li className="font-poppins">
+              <strong>
+                Product Images:
+              </strong>{" "}
+              While some listings use manufacturer stock images for illustrative purposes-Where packeging or minor cosmetic details may vary slightly due to manufacturer updates-we also feature our own genuine photographs taken directly of actual items in stock at our Windles facility so you can insprct the exact item and condition before ordering.
             </li>
           </ul>
         </section>
@@ -125,7 +127,7 @@ const TermsAndCondition = () => {
           </h2>
 
           <ul className="font-poppins list-disc list-outside space-y-5 pl-6 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               All prices on{" "}
               <strong className="font-poppins font-bold italic">
                 www.plastixely.com
@@ -154,12 +156,12 @@ const TermsAndCondition = () => {
               </strong>
             </li>
 
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               Delivery charges are calculated at checkout (or quoted on your
               invoice) based on item weight, dimensions, and destination.
             </li>
 
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               Full payment is required prior to dispatch via our accepted
               online checkout payment providers or by direct bank transfer
               (BACS / Faster Payments) for invoiced orders.
@@ -174,21 +176,21 @@ const TermsAndCondition = () => {
           </h2>
 
           <ul className="font-poppins list-disc list-outside space-y-5 pl-6 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               Orders are dispatched from our facility in Widnes, UK (UK EORI:{" "}
               <strong className="font-poppins font-bold">
                 GB048164708000
               </strong>
-              ). Estimated delivery timeframes are provided at checkout and
+              ). Estimated delivery time frames are provided at checkout and
               are not guaranteed against courier delays.
             </li>
 
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               Risk of loss or damage passes to you upon delivery to your
               specified address.
             </li>
 
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               <strong className="font-poppins font-bold">
                 EU &amp; International Orders:
               </strong>{" "}
@@ -206,7 +208,7 @@ const TermsAndCondition = () => {
           </h2>
 
           <ul className="font-poppins list-disc list-outside space-y-5 pl-6 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               <strong className="font-poppins font-bold">
                 UK &amp; EU Statutory Cooling-Off Period:
               </strong>{" "}
@@ -216,18 +218,18 @@ const TermsAndCondition = () => {
               receiving the goods without giving a reason.
             </li>
 
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               Returned items must be unused, uninstalled, undamaged, and in
               their original packaging with all accessories and manuals
               included.
             </li>
 
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               Unless an item is faulty or misdescribed, the buyer is
               responsible for return postage costs.
             </li>
 
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               <strong className="font-poppins font-bold">Exceptions:</strong>{" "}
               Custom-ordered items, opened electrical/electronic components
               that have been fitted or powered on, and hygiene-sealed items
@@ -243,14 +245,14 @@ const TermsAndCondition = () => {
           </h2>
 
           <ul className="font-poppins list-disc list-outside space-y-5 pl-6 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               Warranty coverage varies by item, brand, and condition. Specific
               terms are outlined in each product description and governed by
               our <strong className="font-poppins font-bold">Warranty</strong>{" "}
               page.
             </li>
 
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               These terms do not affect your mandatory statutory rights under
               applicable UK, EU, or local consumer protection laws.
             </li>
@@ -264,7 +266,7 @@ const TermsAndCondition = () => {
           </h2>
 
           <ul className="font-poppins list-disc list-outside space-y-5 pl-6 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               <strong className="font-poppins font-bold italic">
                 FD Plastix, Toolz &amp; Sparez Ltd
               </strong>{" "}
@@ -274,12 +276,12 @@ const TermsAndCondition = () => {
               or failure of any supplied part or tool.
             </li>
 
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               Products must be installed and operated in accordance with
               manufacturer instructions and applicable safety standards.
             </li>
 
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               Nothing in these terms limits or excludes our liability for
               death or personal injury caused by our negligence, fraud, or any
               liability that cannot be excluded under English law.
@@ -294,7 +296,7 @@ const TermsAndCondition = () => {
           </h2>
 
           <ul className="font-poppins list-disc list-outside space-y-5 pl-6 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               These Terms &amp; Conditions and any dispute arising from your
               purchase are governed by the laws of{" "}
               <strong className="font-poppins font-bold">

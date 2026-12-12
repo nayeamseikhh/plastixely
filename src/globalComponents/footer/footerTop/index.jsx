@@ -1,3 +1,4 @@
+
 import { useTranslation } from "react-i18next";
 // import { HiMiniArrowTurnDownLeft } from "react-icons/hi2";
 
@@ -17,7 +18,7 @@ const FooterTop = () => {
       </div>
 
       <div>
-        <div className="mt-2 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2 md:flex md:justify-end">
+        <div className="mt-2 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2 md:flex md:justify-end md:gap-8">
           <input
             type="text"
             name="email"

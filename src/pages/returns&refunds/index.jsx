@@ -32,7 +32,7 @@ const Heading = ({ n, children }) => (
 
 // Paragraph
 const Para = ({ children }) => (
-  <p className="font-poppins my-3 text-justify text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
+  <p className="font-poppins my-3 text-[16px] leading-[1.6] sm:text-[17px] md:text-[18px]">
     {children}
   </p>
 );
@@ -41,7 +41,7 @@ const Para = ({ children }) => (
 const Bullet = ({
   label,
   children,
-  className = "text-justify",
+  className = "",
 }) => (
   <li className={`font-poppins ${className}`}>
     {label && (
@@ -201,7 +201,9 @@ const ReturnAndRefunds = () => {
               replacement, repair, or full refund in accordance with your
               statutory consumer rights and our{" "}
               <strong className="font-poppins font-bold underline underline-offset-2">
-                Warranty
+                <a href="/warranty">
+                  Warranty
+                </a>
               </strong>{" "}
               page.
             </Bullet>
@@ -218,7 +220,7 @@ const ReturnAndRefunds = () => {
 
           <Steps>
 
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               <strong className="font-poppins font-bold">
                 Request Authorization:
               </strong>{" "}
@@ -227,7 +229,7 @@ const ReturnAndRefunds = () => {
               prior authorization, as this may delay processing.
             </li>
 
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               <strong className="font-poppins font-bold">
                 Pack Securely:
               </strong>{" "}
@@ -236,7 +238,7 @@ const ReturnAndRefunds = () => {
               boxes) and include your order number inside the parcel.
             </li>
 
-            <li className="font-poppins text-justify">
+            <li className="font-poppins">
               <strong className="font-poppins font-bold">
                 Dispatch:
               </strong>{" "}
